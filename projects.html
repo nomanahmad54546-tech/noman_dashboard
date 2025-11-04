@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects - Noman's Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/profile.jpg" alt="Profile" class="avatar">
+        <div>
+          <h1>Noman Ahmad</h1>
+          <p class="muted">Projects & Work</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> ">Home</a>
+        <a href="skills.html" class="nav-link"><i class="fa-solid fa-code"></i> ">Skills</a>
+        <a href="projects.html" class="nav-link"><i class="fa-solid fa-diagram-project"></i>  active">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>My Projects</h2>
+      <p>Filter by technology to find projects.</p>
+
+      <div class="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="javascript">JavaScript</button>
+        <button class="chip" data-filter="python">Python</button>
+        <button class="chip" data-filter="ml">ML</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Project cards -->
+        <article class="project-card" data-tech="ml python">
+          <h3>Smart Traffic Flow Prediction</h3>
+          <p class="muted">Technologies: Python, ML, Pandas</p>
+          <p><strong>Problem:</strong> Unpredictable intersection congestion.</p>
+          <p><strong>Unique:</strong> Real-time sensor fusion + weather features.</p>
+          <p><strong>Competitor:</strong> Existing traffic APIs; our model focuses on local sensors.</p>
+          <p><a href="#" class="link">Demo / GitHub</a></p>
+        </article>
+
+        <article class="project-card" data-tech="javascript">
+          <h3>Slide Compiler</h3>
+          <p class="muted">Technologies: C#, PowerPoint automation, Windows Forms</p>
+          <p><strong>Problem:</strong> Manual merging of slides from many PPTs.</p>
+          <p><strong>Unique:</strong> 10-file pickers + range-based merge UI.</p>
+          <p><strong>Competitor:</strong> Manual copy-paste / paid tools.</p>
+          <p><a href="#" class="link">Demo / GitHub</a></p>
+        </article>
+
+        <article class="project-card" data-tech="javascript">
+          <h3>Air Pollution Dashboard</h3>
+          <p class="muted">Technologies: React, JS, Weather APIs</p>
+          <p><strong>Problem:</strong> Citizens need actionable smog predictions.</p>
+          <p><strong>Unique:</strong> Today's Highlight + SMOG predictor UI.</p>
+          <p><strong>Competitor:</strong> Generic weather apps.</p>
+          <p><a href="#" class="link">Demo / GitHub</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+    <div class="social-row">
+      <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+      <a href="mailto:example@email.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="tel:+920000000000" title="Phone"><i class="fa-solid fa-phone"></i></a>
+    </div>
+    
+      <p>Made for Assignment-2. &copy; <span id="year3"></span> Noman Ahmad</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

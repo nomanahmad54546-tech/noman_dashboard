@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Skills - Noman's Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/profile.jpg" alt="Profile" class="avatar">
+        <div>
+          <h1>Noman Ahmad</h1>
+          <p class="muted">Skills & Proficiency</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> ">Home</a>
+        <a href="skills.html" class="nav-link"><i class="fa-solid fa-code"></i>  active">Skills</a>
+        <a href="projects.html" class="nav-link"><i class="fa-solid fa-diagram-project"></i> ">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Technical Skills</h2>
+      <p>Below are my technical skills with animated progress bars.</p>
+
+      <div class="skills-list">
+        <div class="skill">
+          <div class="skill-head">
+            <strong>HTML & CSS</strong><span class="percent">90%</span>
+          </div>
+          <div class="progress" data-value="90"><div class="progress-fill"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-head">
+            <strong>JavaScript</strong><span class="percent">82%</span>
+          </div>
+          <div class="progress" data-value="82"><div class="progress-fill"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-head">
+            <strong>React</strong><span class="percent">70%</span>
+          </div>
+          <div class="progress" data-value="70"><div class="progress-fill"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-head">
+            <strong>Python</strong><span class="percent">75%</span>
+          </div>
+          <div class="progress" data-value="75"><div class="progress-fill"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Notes</h3>
+      <p class="muted">Progress bars animate when this page is visible. Each student's numbers should be unique for the assignment.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+    <div class="social-row">
+      <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+      <a href="mailto:example@email.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="tel:+920000000000" title="Phone"><i class="fa-solid fa-phone"></i></a>
+    </div>
+    
+      <p>Made for Assignment-2. &copy; <span id="year2"></span> Noman Ahmad</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
